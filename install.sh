@@ -121,4 +121,6 @@ else
 fi
 
 say "Done. Copy a skill from ./skills into your OpenClaw workspace to get started."
-(( DRY_RUN )) && warn "Dry-run only — no packages were installed or onboarding started."
+if (( DRY_RUN )); then
+  warn "Dry-run only — no packages were installed or onboarding started."
+fi

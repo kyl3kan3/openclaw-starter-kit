@@ -25,3 +25,6 @@ jobs:
         run: |
           cp .env.example .env
           ./install.sh --dry-run --skip-onboard
+
+      - name: Installer completion regression (offline)
+        run: bash scripts/test-install-exit.sh
