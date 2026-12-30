@@ -14,7 +14,7 @@ Turns a photo of a receipt into a logged row. Forward a receipt to your OpenClaw
 4. It replies with a one-line confirmation so you can catch mis-reads.
 
 ## Setup
-- Set your sheet target in the workspace config (see `example-config.md` below or the deep-dive guide).
+- Copy `example-config.yaml` into your OpenClaw config directory and set your sheet target (CSV, Google Sheet, or SQLite).
 - Grant the agent the messaging + sheet tools it needs — nothing more.
 
 ## Steps for the agent
