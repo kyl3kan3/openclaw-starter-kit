@@ -1,0 +1,20 @@
+# Expense tracker — example configuration (copy to your OpenClaw config dir)
+
+sheet:
+  provider: csv
+  path: ~/.openclaw/expenses.csv
+  columns:
+    - date
+    - vendor
+    - total
+    - currency
+
+sources:
+  - channel: telegram
+    enabled: true
+
+vision:
+  confirm_low_confidence: true
+
+guardrails:
+  write_only_sheet: true
